@@ -1,4 +1,4 @@
-# AI Home Control Simulator
+# AI Smart Home Control Simulator
 
 A scaffolded MERN + Agent AI + DevOps project to simulate home automation. Includes:
 - Backend (Express, Socket.IO, Mongoose)
